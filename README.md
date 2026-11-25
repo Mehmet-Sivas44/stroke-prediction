@@ -1,6 +1,33 @@
-Stroke Prediction with a Rare Outcome / SE309-05
-Mehmet Sivaslıoğlu-230201071 / Mehmet-Sivas44
+# Stroke Prediction with a Rare Outcome
+**Topic code:** SE309-05
+
+## Member
+| Name | Student No | GitHub |
+|---|---|---|
+| Mehmet Sivaslıoğlu | 230201071 | [Mehmet-Sivas44](https://github.com/Mehmet-Sivas44) |
+
+## About
+Predicting stroke from a public dataset where only ~5% of patients had a stroke. Shows why accuracy misleads, uses suitable metrics, handles class imbalance, and chooses a threshold based on a clinical scenario. Not a diagnostic tool.
+
+## How to run
+<>
 
 ## Data sources
 - Stroke Prediction Dataset (Kaggle, fedesoriano): <link>
 - License: Data files © Original Authors
+
+## Folder structure
+- `data/` – dataset
+- `notebooks/` – Colab notebooks
+- `reports/` – final report
+
+## Contributions
+- Mehmet Sivaslıoğlu – all parts (individual project)
+
+## Video
+<>
+
+## External code, libraries and AI tools
+<>
+
+
