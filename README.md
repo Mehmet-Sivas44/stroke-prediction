@@ -10,7 +10,8 @@
 Predicting stroke from a public dataset where only ~5% of patients had a stroke. Shows why accuracy misleads, uses suitable metrics, handles class imbalance, and chooses a threshold based on a clinical scenario. Not a diagnostic tool.
 
 ## How to run
-<>
+1. Open Google Colab → File → Open notebook → GitHub → this repository.
+2. Run in order: `notebooks/01_eda.ipynb`, `notebooks/02_preprocessing.ipynb`, `notebooks/03_baseline_models.ipynb`.
 
 ## Data sources
 - Stroke Prediction Dataset (Kaggle, fedesoriano): <link>
