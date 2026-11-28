@@ -18,7 +18,8 @@ Predicting stroke from a public dataset where only ~5% of patients had a stroke.
 - License: Data files © Original Authors
 
 ## Folder structure
-- `data/` – dataset
+- `data/` – raw dataset
+- `data/processed/` – stratified train/test split (80/20)
 - `notebooks/` – Colab notebooks
 - `reports/` – final report
 
@@ -29,6 +30,6 @@ Predicting stroke from a public dataset where only ~5% of patients had a stroke.
 <>
 
 ## External code, libraries and AI tools
-<>
-
+- Libraries: pandas, numpy, scikit-learn, imbalanced-learn, matplotlib, seaborn
+- AI tools: Claude (Anthropic)
 
