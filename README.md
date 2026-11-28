@@ -14,7 +14,7 @@ Predicting stroke from a public dataset where only ~5% of patients had a stroke.
 2. Run in order: `notebooks/01_eda.ipynb`, `notebooks/02_preprocessing.ipynb`, `notebooks/03_baseline_models.ipynb`.
 
 ## Data sources
-- Stroke Prediction Dataset (Kaggle, fedesoriano): <link>
+- Stroke Prediction Dataset (Kaggle, fedesoriano): https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
 - License: Data files © Original Authors
 
 ## Folder structure
@@ -31,5 +31,5 @@ Predicting stroke from a public dataset where only ~5% of patients had a stroke.
 
 ## External code, libraries and AI tools
 - Libraries: pandas, numpy, scikit-learn, imbalanced-learn, matplotlib, seaborn
-- AI tools: Claude (Anthropic)
+- AI tools: Claude (Anthropic) – used for explaining concepts, discussing methodological options, and drafting code.
 
